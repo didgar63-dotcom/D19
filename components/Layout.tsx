@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function Layout({children}){return (<div><header className='py-4'><div className='container flex justify-between items-center'><div><div style={{fontWeight:800,color:'#fff'}}>دیدگر</div><div style={{color:'#cfcfd6'}}>پلتفرم هوشمند همگام‌ساز مهارت‌های تحصیلی و شغلی</div></div><nav className='flex gap-4'><Link href='/book'>رزرو</Link><Link href='/dashboard'>داشبورد</Link></nav></div></header><main className='container py-8'>{children}</main></div>)}

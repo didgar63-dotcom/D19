@@ -1,0 +1,2 @@
+import Layout from '../components/Layout'
+export default function Home(){return (<Layout><section className='grid md:grid-cols-2 gap-6'><div><h1 style={{fontSize:36,fontWeight:900,color:'#fff'}}>پلتفرم خدماتی هوشمند — دیدگر</h1><p style={{color:'#d0cfe0'}}>تکنسین‌های استخدامی ما، قیمت‌گذاری منصفانه با هوش مصنوعی، پرداخت امانی و گارانتی کیفیت.</p><div className='mt-4'><a className='btn' href='/book'>درخواست سرویس</a></div></div><div className='card'>کارت اطلاعات</div></section></Layout>)}

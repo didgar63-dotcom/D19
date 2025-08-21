@@ -1,0 +1,1 @@
+export default function handler(req,res){ if(req.method!=='POST') return res.status(405).end(); const {text=''}=req.body||{}; let price=500000; if(text.includes('کولر')) price=700000; res.json({intent:'demo',price}) }

@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: didgar
+      POSTGRES_PASSWORD: didgarpass
+      POSTGRES_DB: didgardb
+    ports:
+      - '5432:5432'
+    volumes:
+      - ./infra/postgres-data:/var/lib/postgresql/data
